@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 年会徽标：金色菱形 + 红色丝带 + 中央“年”字 -->
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3c9"/>
+      <stop offset="0.45" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#f0a500"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3262e"/>
+      <stop offset="1" stop-color="#9c1016"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#red)"/>
+  <path d="M32 6 L58 32 L32 58 L6 32 Z" fill="none" stroke="url(#gold)" stroke-width="2.4"/>
+  <circle cx="32" cy="32" r="17" fill="url(#gold)"/>
+  <circle cx="32" cy="32" r="17" fill="none" stroke="#b97d00" stroke-width="1.2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif"
+        font-size="22" font-weight="800" fill="#8c0f15">年</text>
+</svg>
